@@ -1,0 +1,1 @@
+Idag fortsatte jag arbeta med att starta upp arbetet och göra ett ER-diagram. Börjar bli klart, behöver göra skisser till nästa vecka och sedan ska jag skriva om dem på lektionen. Små ändringar krävs fortfarande på ER-diagrammet.
