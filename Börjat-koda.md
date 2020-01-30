@@ -1,0 +1,1 @@
+Nu har jag börjat koda och skapat en massa olika sidor. Funktionaliteten börjar komma på plats.
